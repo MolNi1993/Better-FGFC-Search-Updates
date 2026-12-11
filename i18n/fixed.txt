@@ -1,0 +1,11 @@
+fgfc_region=Région
+fgfc_status=Statut
+fgfc_contract=Contrat
+fgfc_sector=Secteur
+fgfc_service=Service
+fgfc_employer=Employeur
+fgfc_workload=Tâche
+fgfc_vacancies=Postes vacants
+fgfc_deadline=Date limite de candidature
+fgfc_career_group=Groupe de traitement
+fgfc_apply=Postuler ici

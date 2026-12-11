@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Own design: a town hall (communal employer) and a magnifier with a check mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- pediment -->
+    <path android:fillColor="#FFFFFF" android:pathData="M52,23.5 L77,43 H27 Z" />
+    <!-- entablature -->
+    <path android:fillColor="#FFFFFF" android:pathData="M28.5,44.5 H75.5 V48.5 H28.5 Z" />
+    <!-- columns -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32.5,50 H38 V68 H32.5 Z M43.5,50 H49 V68 H43.5 Z M55,50 H60.5 V68 H55 Z M66,50 H71.5 V68 H66 Z" />
+    <!-- steps -->
+    <path android:fillColor="#FFFFFF" android:pathData="M29.5,69.5 H74.5 V72.5 H29.5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M27.5,74 H76.5 V77.5 H27.5 Z" />
+    <!-- round window in the pediment -->
+    <path
+        android:fillColor="#0A2E4D"
+        android:pathData="M52,32.6 A3.6,3.6 0 0 1 55.6,36.2 A3.6,3.6 0 0 1 52,39.8 A3.6,3.6 0 0 1 48.4,36.2 A3.6,3.6 0 0 1 52,32.6 Z" />
+    <!-- magnifier: lens background -->
+    <path
+        android:fillColor="#0C3F5E"
+        android:pathData="M68,52 A10,10 0 0 1 78,62 A10,10 0 0 1 68,72 A10,10 0 0 1 58,62 A10,10 0 0 1 68,52 Z" />
+    <!-- magnifier: ring -->
+    <path
+        android:pathData="M68,53.5 A8.5,8.5 0 0 1 76.5,62 A8.5,8.5 0 0 1 68,70.5 A8.5,8.5 0 0 1 59.5,62 A8.5,8.5 0 0 1 68,53.5 Z"
+        android:strokeWidth="3.4">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="60" android:startY="52"
+                android:endX="80" android:endY="76">
+                <item android:offset="0" android:color="#FFFFD25A" />
+                <item android:offset="1" android:color="#FFF59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- magnifier: handle -->
+    <path
+        android:pathData="M74.6,68.6 L80.2,74.2"
+        android:strokeWidth="4.4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="60" android:startY="52"
+                android:endX="80" android:endY="76">
+                <item android:offset="0" android:color="#FFFFD25A" />
+                <item android:offset="1" android:color="#FFF59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- check mark -->
+    <path
+        android:pathData="M63.9,62.2 L66.9,65.1 L72.3,59.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

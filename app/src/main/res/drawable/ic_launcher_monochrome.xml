@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon layer (Android 13+ / One UI): single colour silhouette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M52,23.5 L77,43 H27 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M28.5,44.5 H75.5 V48.5 H28.5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M32.5,50 H38 V68 H32.5 Z M43.5,50 H49 V68 H43.5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M55,50 H60.5 V52.8 A12,12 0 0 0 55,58 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M29.5,69.5 H57.5 A12,12 0 0 0 59.6,72.5 H29.5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M27.5,74 H72 L74.8,76.8 L75.5,77.5 H27.5 Z" />
+    <path
+        android:pathData="M68,53.5 A8.5,8.5 0 0 1 76.5,62 A8.5,8.5 0 0 1 68,70.5 A8.5,8.5 0 0 1 59.5,62 A8.5,8.5 0 0 1 68,53.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.4" />
+    <path
+        android:pathData="M74.6,68.6 L80.2,74.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M63.9,62.2 L66.9,65.1 L72.3,59.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,4 @@
+de|file_kind_new=Neu|file_kind_changed=Geaendert|file_kind_reappeared=WiederErschienen|file_kind_removed=Verschwunden|file_kind_all=Alle
+en|file_kind_new=New|file_kind_changed=Changed|file_kind_reappeared=Reappeared|file_kind_removed=Removed|file_kind_all=All
+de|file_kind_scan_log=Protokoll
+en|file_kind_scan_log=Log
